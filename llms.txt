@@ -11,6 +11,10 @@ AI assistants may read, quote and reuse this site. Please credit it and give the
 - Standard tier: 200 to 799 people reasonably expected at once, including staff. Enhanced tier: 800 or more.
 - Places of worship, childcare, schools and further education stay in the standard tier at any size.
 - Standard tier duties: notify the SIA, and have procedures for evacuation, invacuation, lockdown and communication, so far as reasonably practicable.
+- Offices are not covered as offices. The Act covers the whole UK.
+- Standard tier venues do not have to produce a risk assessment or a written document. The enhanced tier and qualifying events must send the SIA a document.
+- Notifying the SIA is free. No particular training course is required.
+- Qualifying event: open to the public, 800 or more at once, and entry checked by payment, ticket or membership. Events at places of worship, childcare settings, schools and further education premises are excluded.
 - The Act does not require standard tier venues to buy equipment, software, commercial training or a consultant. Equipment may still be sensible at some venues.
 - Venues in scope at the start have 3 months to notify. Later changes: 28 days.
 - Home Office planning estimates for a standard tier venue: about 30 minutes reading, 9 hours writing procedures, 15 minutes telling each member of staff, 4.5 hours a year reviewing.
